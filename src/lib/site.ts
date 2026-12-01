@@ -9,6 +9,9 @@ export const SITE_LOCALE = 'es_AR'
 export const SITE_DEFAULT_OG_IMAGE = '/og-default.jpg'
 export const SITE_LOGO = '/logo.png'
 
+// Google Analytics 4 measurement ID (public by design: it ships in the page source).
+export const GA_MEASUREMENT_ID = 'G-J2GSS3NLBM'
+
 export const SITE_CONTACT = {
   email: 'info@todoarcade.com.ar',
   telephone: '+5491164045074',

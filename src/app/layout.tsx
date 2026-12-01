@@ -7,6 +7,7 @@ import { CartSidebar } from '@/components/cart/CartSidebar'
 import { ToastContainer } from '@/components/ui/ToastContainer'
 import { AuthProvider } from '@/components/auth/AuthProvider'
 import { JsonLd } from '@/components/seo/JsonLd'
+import { Analytics } from '@/components/seo/Analytics'
 import {
   SITE_URL,
   SITE_NAME,
@@ -173,6 +174,7 @@ export default function RootLayout({
       </head>
       <body>
         <JsonLd data={siteJsonLd} />
+        <Analytics />
         <AuthProvider>
           <a href="#contenido" className="skip-link">
             Saltar al contenido

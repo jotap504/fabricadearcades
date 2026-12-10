@@ -153,7 +153,7 @@ export async function createMercadoPagoCheckout(input: MercadoPagoCheckoutInput)
         pending: `${appUrl}/checkout/mercadopago/retorno?outcome=pending`,
       },
       notificationUrl: `${appUrl}/api/mercadopago/webhook`,
-      statementDescriptor: 'FABRICARCADE',
+      statementDescriptor: 'TODOARCADE',
     })
 
     const checkoutUrl = await pickCheckoutUrl(preference)
